@@ -1,0 +1,149 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+header {
+    background-color: khaki;
+    padding: 15px;
+    margin: 5px;
+}
+
+nav ul {
+    padding-left: 0;
+}
+
+nav a:hover {
+    font-weight: bold;
+}
+
+nav {
+    padding-top: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin: 5px;
+    background-color: lightyellow;
+    width: 15%;
+}
+
+nav li {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    font-size: large;
+}
+
+main {
+    padding: 10px;
+    margin: 5px;
+    width: 100%;
+}
+
+footer {
+    background-color: rgb(63, 71, 78);
+    color: white;
+    padding: 15px;
+    margin: 5px;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.title {
+    font-size: xx-large;
+    font-weight: bolder;
+}
+
+.subtitle{
+    font-size: x-large;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.principal {
+    display: flex; 
+    flex-direction: column;
+}
+
+.contenido {
+    display: flex;
+    min-height: 50vh;
+}
+
+.juegos-cont {
+    display: flex;
+}
+
+.juego-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.juego-card span:nth-child(1) {
+    font-size: large;
+    font-weight: bold;
+    background-color: midnightblue;
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 5px;
+}
+
+.juego-card span:nth-child(3) {
+    font-style: italic;
+}
+
+.juego-card img {
+    width: 200px;
+    height: 200px;
+}
+
+.form-contacto {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+}
+
+.contacto-entrada {
+    width: 100%;
+    display: flex;  
+    margin: 5px;
+}
+
+.contacto-entrada div input {
+    width: 95%;
+}
+
+.contacto-entrada div textarea {
+    width: 95%;
+    resize: none;
+}
+.contacto-entrada div select {
+    width: 98%;
+}
+
+.contacto-entrada div:nth-of-type(1) {
+    width: 30%;  
+}
+
+.contacto-entrada div:nth-of-type(2) {
+    width: 70%;  
+}
+
+.contacto-boton {
+    margin-top: 10px;
+    width: 100%;
+    text-align: right;
+}
+
+.contacto-boton input {
+    background-color: midnightblue;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+}
