@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+ 
+<head>
+    <meta charset="utf-8">
+    <title>Ejemplo HTML + CSS</title>    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script src="./js/js.storage.min.js"></script>
+    <script src="./js/carrito.js"></script>
+    <script src="./js/juegos.js"></script>
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+ 
+<body>
+    <div class="principal">
+        <header>
+            <div class="navbar navbar-expand-sm">
+                <div class="container-fluid">
+                    <a class="navbar-brand title" href="#">Juegos de mesa</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-0 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="./index.html">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./juegos.html">Listado de juegos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./contacto.html">Contacto</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="contenido">
+            <main>
+                <div class="subtitle">Listado de juegos</div>
+
+                <div class="juegos-cont">
+                    <div id="loading-games">
+                        Cargando... &nbsp;
+                        <img style="width: 50px;" src="./img/loading.gif"/>
+                    </div>
+                    <div id="error-carga" style="display: none; color: red; font-weight: bolder;">                        
+                        <img style="width: 30px;" src="./img/warning.png"/>&nbsp;
+                        No se pudieron cargar los datos de los juegos.
+                    </div>
+                </div>
+
+                <div>
+                    <button id="mostrar-carrito" style="display: none;" class="btn btn-primary">Mostrar carrito</button>
+                </div>
+            </main>
+        </div>        
+
+        <footer>
+            <div class="footer-cont">
+                © 2026 Mi Sitio Web. Todos los derechos reservados.
+            </div>
+        </footer>  
+    </div>
+</body>
+ 
+</html>
