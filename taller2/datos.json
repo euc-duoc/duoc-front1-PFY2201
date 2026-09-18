@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "titulo": "El lobo estepario",
+        "img": "./img/libro-lobo-estepario.webp",
+        "autor": "Hermann Hesse",
+        "precio": 10000        
+    },
+    {
+        "id": 2,
+        "titulo": "El extranjero",
+        "img": "./img/libro-extranjero.webp",
+        "autor": "Albert Camus",
+        "precio": 8000        
+    },
+    {
+        "id": 3,
+        "titulo": "Demian",
+        "img": "./img/libro-demian.webp",
+        "autor": "Hermann Hesse",
+        "precio": 9000        
+    },
+    {
+        "id": 4,
+        "titulo": "Otro libro",
+        "img": "./img/libro-demian.webp",
+        "autor": "Hermann Hesse",
+        "precio": 3000        
+    }
+]

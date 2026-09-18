@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+ 
+<head>
+    <meta charset="utf-8">
+    <title>Bookstore</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <link rel="stylesheet" href="./css/estilos-general.css">
+    <script src="./js/base.js"></script>
+
+</head>
+ 
+<body>
+    <div class="contenedor">
+        <div class="row">
+            <!-- header -->
+            <div class="col header">
+                <div><img src="./img/logo.png" /></div>
+                <div>Bookstore</div>
+            </div>
+        </div>
+
+        <!-- menu -->
+        <div class="row">
+            <div class="navbar navbar-expand-sm bg-body-tertiary">
+                <div class="container-fluid">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Novelas</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Autoayuda</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Novelas</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="./index.html">Otros</a>
+                            </li>                           
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- ppal -->
+            <div class="col principal">
+                <div class="titulo-cont w-100">Otros</div>
+
+                <div class="cont-tarjetas w-100">
+
+                    <div id="indicador-carga">Cargando...</div>
+                    <div id="indicador-error" style="display: none;">No se pudieron cargar los libros.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- footer -->
+        <div class="row text-center">
+            <div class="col-sm caja-inferior mapa text-start">
+                <div>Ubicación</div>
+                <div><img src="./img/mapa.jpg"/></div>
+            </div>
+
+            <div class="col-sm caja-inferior text-start">
+                <div>Nosotros</div>
+                <div><a href="#">Equipo de tienda</a></div>
+                <div><a href="#">Nuestra historia</a></div>
+            </div>
+
+            <div class="col-sm caja-inferior text-start">
+                <div>Envío</div>
+                <div><a href="#">Servicio express</a></div>
+                <div><a href="#">Regiones y envío</a></div>
+                <div><a href="#">Política de envío</a></div>
+            </div>
+
+            <div class="col-sm caja-inferior text-start">
+                <div>Contacto</div>
+                <div>
+                    <div>
+                        <div>Nombre</div>
+                        <input id="contacto-nombre" type="text"></input> 
+                        <div id="error-nombre" style="color: red; font-weight: bold; display: none;">Debe ingresar un nombre</div>
+                    </div>
+                    <div>
+                        <div>Motivo</div>
+                        <textarea id="contacto-motivo" type="textarea" rows="10"></textarea>
+                        <div id="error-motivo" style="color: red; font-weight: bold; display: none;">Debe ingresar un motivo</div>
+                    </div>
+                    <div>
+                        <button id="contacto-enviar" type="button" class="btn btn-primary">Enviar</button>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+</body> 
+</html>
