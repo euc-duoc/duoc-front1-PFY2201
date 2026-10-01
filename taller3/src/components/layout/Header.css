@@ -1,0 +1,19 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header > div > img {
+    width: 80px;
+    margin-left: 20px;
+}
+
+.header > div {
+    align-content: center;
+}
+
+.header div:nth-of-type(2) {
+    font-size: 3rem;
+    font-weight: bolder;
+    margin-right: 20px;
+}
